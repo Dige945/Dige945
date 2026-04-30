@@ -5,9 +5,8 @@
 I am Steven Xie, currently a sophomore in WuHan University, majoring in Software Engineering and pursuing a bacherlor's degree.
 
 - 🔭 I’m currently working on 404
-- 🌱 I’m currently learning LLM,Computer Vision
+- 🌱 I’m currently learning Computer Vision, Generative AI
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dige945&show_icons=true&theme=Gradient)](https://github.com/Dige945/github-readme-stats)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dige945&layout=compact)
 
